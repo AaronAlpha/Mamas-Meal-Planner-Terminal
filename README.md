@@ -4,24 +4,19 @@ To create "Mama's Meal Planner", but for the terminal (future plans include impl
 
 ## // TODO
 // preemptive work 
-- [] Vision Document
-- [] Software Requirements Document (SRS)
+- [ ] Vision Document
+- [ ] Software Requirements Document (SRS)
 
 // pre-development
-- [] JUnit Test Cases
+- [ ] JUnit Test Cases
 
 // development (dependent on the 
-- [] 
-- [] 
+- [ ] 
+- [ ] 
 
 // post-development (not yet)
 
-
-<br>
 ## Contents (include a tree/file structure screenshot and explanation for each file etc)
-
-
-
 
 
 ## References (links and vids)
