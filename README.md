@@ -10,7 +10,7 @@ To create "Mama's Meal Planner", but for the terminal (future plans include impl
 // pre-development
 - [ ] JUnit Test Cases
 
-// development (dependent on the 
+// development (dependent on the Vision Doc and SRS)
 - [ ] 
 - [ ] 
 
