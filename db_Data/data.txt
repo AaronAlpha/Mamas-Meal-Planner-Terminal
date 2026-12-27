@@ -1,1 +1,2 @@
 -- contains the data to be added to the MongoDB database
+-- has to be in JSON format for MongoDB
