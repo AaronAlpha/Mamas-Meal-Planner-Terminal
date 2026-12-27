@@ -11,6 +11,7 @@ This project will utilize Gradle instead of Maven for flexibility/learning.
 
 // pre-development
 - [ ] JUnit Test Cases
+- [ ] Gradle-Groovy tutorial/work?
 
 // development (dependent on the Vision Doc and SRS)
 - [ ] 
