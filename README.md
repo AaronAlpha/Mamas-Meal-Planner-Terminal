@@ -1,4 +1,4 @@
-# Mama's Meal Planner - CLI/Terminal edition
+# Mama's Meal Planner - Terminal Implementation
 To create "Mama's Meal Planner", but for the terminal (future plans include implementation with the Spring Framework)
 
 This project will utilize Gradle instead of Maven for flexibility/learning.
